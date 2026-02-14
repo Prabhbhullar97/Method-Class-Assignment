@@ -1,0 +1,14 @@
+D:\HTml\MethodAssignment\bin\Debug\net9.0\MethodAssignment.exe
+D:\HTml\MethodAssignment\bin\Debug\net9.0\MethodAssignment.deps.json
+D:\HTml\MethodAssignment\bin\Debug\net9.0\MethodAssignment.runtimeconfig.json
+D:\HTml\MethodAssignment\bin\Debug\net9.0\MethodAssignment.dll
+D:\HTml\MethodAssignment\bin\Debug\net9.0\MethodAssignment.pdb
+D:\HTml\MethodAssignment\obj\Debug\net9.0\MethodAssignment.GeneratedMSBuildEditorConfig.editorconfig
+D:\HTml\MethodAssignment\obj\Debug\net9.0\MethodAssignment.AssemblyInfoInputs.cache
+D:\HTml\MethodAssignment\obj\Debug\net9.0\MethodAssignment.AssemblyInfo.cs
+D:\HTml\MethodAssignment\obj\Debug\net9.0\MethodAssignment.csproj.CoreCompileInputs.cache
+D:\HTml\MethodAssignment\obj\Debug\net9.0\MethodAssignment.dll
+D:\HTml\MethodAssignment\obj\Debug\net9.0\refint\MethodAssignment.dll
+D:\HTml\MethodAssignment\obj\Debug\net9.0\MethodAssignment.pdb
+D:\HTml\MethodAssignment\obj\Debug\net9.0\MethodAssignment.genruntimeconfig.cache
+D:\HTml\MethodAssignment\obj\Debug\net9.0\ref\MethodAssignment.dll
